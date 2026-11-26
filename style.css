@@ -1,0 +1,609 @@
+
+/* =================================
+   OUR LITTLE LOVE STORY
+   Sky Blue Tulip Romantic Theme
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --blue: #87ceeb;
+    --dark-blue: #245477;
+    --pink: #f28bab;
+    --deep-pink: #d94f7d;
+    --cream: #fffafd;
+    --text: #65465b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background-color: var(--blue);
+    background-image:
+        linear-gradient(
+            rgba(135, 206, 235, 0.20),
+            rgba(135, 206, 235, 0.20)
+        ),
+        url("images/tulip-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+section {
+    position: relative;
+    padding: 90px 20px;
+    text-align: center;
+    background: transparent;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #813d66;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #e64f83;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.intro, .subtext {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+    background: rgba(220, 242, 255, 0.20);
+}
+
+.hero h1 {
+    color: #713c66;
+}
+
+.hero h1 span {
+    color: #e65387;
+}
+
+.scroll-note {
+    margin-top: 55px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #765d86;
+}
+
+/* BUTTONS */
+
+.primary-btn {
+    border: none;
+    padding: 16px 30px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #f28bab, #e65387);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(220, 75, 125, 0.20);
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(220, 75, 125, 0.30);
+}
+
+/* SIDE PHOTOS */
+
+.side-photos {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.left-photos {
+    left: 4%;
+}
+
+.right-photos {
+    right: 4%;
+}
+
+.side-photos img {
+    width: 130px;
+    height: 160px;
+    object-fit: cover;
+    border: 6px solid white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(60, 100, 130, 0.20);
+    transform: rotate(-5deg);
+    transition: 0.3s;
+}
+
+.right-photos img {
+    transform: rotate(5deg);
+}
+
+.side-photos img:hover {
+    transform: scale(1.08) rotate(0deg);
+}
+
+/* LOVE LETTER */
+
+.letter {
+    padding-top: 100px;
+}
+
+.letter-card {
+    max-width: 750px;
+    margin: 30px auto 0;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.90);
+    border: 2px solid rgba(255, 182, 205, 0.75);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(65, 110, 150, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+.letter-card p {
+    font-size: 16px;
+    line-height: 2;
+    text-align: left;
+}
+
+/* MONTHSARY COUNTER */
+
+.counter-card {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.90);
+    box-shadow: 0 12px 35px rgba(65, 110, 150, 0.12);
+}
+
+.counter-card div {
+    min-width: 110px;
+    padding: 20px 15px;
+    border-radius: 18px;
+    background: #e4f5ff;
+}
+
+.counter-card strong {
+    display: block;
+    font-size: 38px;
+    color: #e65387;
+    font-family: 'Playfair Display', serif;
+}
+
+.counter-card span {
+    font-size: 13px;
+    color: #56738b;
+}
+
+.small-note {
+    color: #d94f7d;
+    font-weight: 600;
+}
+
+/* MEMORIES AND PHOTOS */
+
+.memories {
+    padding-top: 80px;
+}
+
+
+/* HIDE MEMORIES UNTIL ENVELOPE IS OPENED */
+.letter-content {
+    display: none;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.90);
+    backdrop-filter: blur(8px);
+}
+
+/* SHOW MEMORIES AFTER CLICKING OPEN LETTER */
+.letter-content.show {
+    display: block;
+    animation: revealLetter 0.8s ease forwards;
+}
+
+@keyframes revealLetter {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.memory-grid figure {
+    padding: 12px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(60, 100, 130, 0.15);
+    transition: 0.3s;
+}
+
+.memory-grid figure:hover {
+    transform: translateY(-7px);
+}
+
+.memory-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.memory-grid figcaption {
+    padding: 15px 5px 8px;
+    color: #d94f7d;
+    font-weight: 600;
+}
+
+.letter-ending {
+    color: #d94f7d;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+/* ENVELOPE SECTION - if still present */
+
+.love-envelope {
+    max-width: 430px;
+    margin: 35px auto;
+    padding: 35px 20px;
+    border-radius: 22px;
+    background: rgba(245, 190, 210, 0.85);
+}
+
+.envelope-cover {
+    padding: 35px 20px;
+    background: #fffafd;
+    border: 2px solid #f5a4c0;
+    border-radius: 15px;
+}
+
+.envelope-cover h3 {
+    margin: 15px 0;
+}
+
+.heart-seal {
+    font-size: 65px;
+}
+
+/* SURPRISE SECTION */
+
+.surprise {
+    padding: 90px 20px;
+}
+
+.surprise-message {
+    max-width: 650px;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #d94f7d;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 15px;
+    text-align: center;
+    color: #765d86;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+footer span {
+    color: #ed5687;
+}
+
+/* MUSIC BUTTON */
+
+.music-btn {
+    position: fixed;
+    bottom: 18px;
+    right: 20px;
+    z-index: 1001;
+    padding: 12px 20px;
+    border: 1px solid #f5b2c8;
+    border-radius: 50px;
+    background: white;
+    color: #d94f7d;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* FLOATING HEARTS */
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* FALLING FLOWERS */
+
+.falling-flower {
+    position: fixed;
+    top: -50px;
+    z-index: 1000;
+    pointer-events: none;
+    user-select: none;
+    animation: flowerFall linear forwards;
+}
+
+@keyframes flowerFall {
+    0% {
+        transform: translateY(-5vh) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .side-photos {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 65px 15px;
+    }
+
+    .letter-card {
+        padding: 25px;
+    }
+
+    .counter-card {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .counter-card div {
+        min-width: 85px;
+    }
+
+    .counter-card strong {
+        font-size: 30px;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-grid img {
+        height: 240px;
+    }
+
+    .letter-content {
+        padding: 20px;
+    }
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -40px;
+    color: #f28bab;
+    pointer-events: none;
+    z-index: 5;
+    animation: heartFloat linear forwards;
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Surprise message */
+.surprise-message {
+    display: none;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 650px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    line-height: 1.9;
+    color: #d94f7d;
+}
+
+/* =================================
+   3D HOLOGRAM TULIP GARDEN
+================================= */
+
+.hologram-section {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.hologram-section.hologram-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hologram-stage {
+    width: min(90vw, 650px);
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+    overflow: hidden;
+    touch-action: pan-y;
+    cursor: grab;
+}
+
+.hologram-stage:active {
+    cursor: grabbing;
+}
+
+.hologram-bouquet {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    transform-style: preserve-3d;
+    transform: rotateX(-10deg) rotateY(0deg);
+    transition: transform 0.15s ease-out;
+    animation: holoFloat 4s ease-in-out infinite;
+}
+
+.holo-tulip {
+    position: absolute;
+    font-size: 95px;
+    filter:
+        drop-shadow(0 0 8px #ffffff)
+        drop-shadow(0 0 15px #6ceaff)
+        drop-shadow(0 0 30px #55cfff);
+    text-shadow: 0 0 15px #8ceaff;
+    user-select: none;
+}
+
+.tulip-one {
+    left: 75px;
+    top: 0;
+    transform: translateZ(65px);
+}
+
+.tulip-two {
+    left: 0;
+    top: 65px;
+    transform: translateZ(-35px) rotateY(-20deg);
+}
+
+.tulip-three {
+    left: 145px;
+    top: 65px;
+    transform: translateZ(-35px) rotateY(20deg);
+}
+
+.tulip-four {
+    left: 35px;
+    top: 130px;
+    transform: translateZ(35px) scale(.85);
+}
+
+.tulip-five {
+    left: 125px;
+    top: 130px;
+    transform: translateZ(35px) scale(.85);
+}
+
+@keyframes holoFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -15px;
+    }
+}
+
+.hologram-caption {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    text-shadow: 0 0 10px #48cfff;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .hologram-stage {
+        height: 320px;
+    }
+
+    .hologram-bouquet {
+        transform: scale(.8);
+    }
+
+    .holo-tulip {
+        font-size: 75px;
+    }
+}
